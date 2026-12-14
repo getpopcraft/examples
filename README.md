@@ -15,6 +15,7 @@ here works with what you can install today.
 | [`@popcraft/runtime`](https://www.npmjs.com/package/@popcraft/runtime) | [runtime/expressions](runtime/expressions) | A weekly digest worked out with an exported app's own expression functions, so the numbers match |
 | | [runtime/site-backend](runtime/site-backend) | An exported site's forms answered from a plain Node server, kept in a JSON file |
 | | [commerce](commerce) | **Next.js Commerce drawn by a PopCraft design**: Shopify's products, cart and checkout rendered by components exported from a storefront template |
+| [`@popcraft/native`](https://www.npmjs.com/package/@popcraft/native) | [native/live-app](native/live-app) | A phone app exported from PopCraft, drawn with React Native's own views, that opens with the design as it is published now |
 | [`@popcraft/plugins`](https://www.npmjs.com/package/@popcraft/plugins) | [getpopcraft/plugins](https://github.com/getpopcraft/plugins) | Plugins, widgets, themes, brushes, shaders and templates |
 
 Node 25 or later for the CLI examples, 24 or later for the rest.
@@ -26,6 +27,7 @@ Node 25 or later for the CLI examples, 24 or later for the rest.
 - [Making templates](https://popcraft.app/docs/api/templates): templates as PopCraft's own are made
 - [Command line](https://popcraft.app/docs/api/cli) · [Designing with an AI agent](https://popcraft.app/docs/api/agents)
 - [Exporting to Next.js](https://popcraft.app/docs/exporting/nextjs): what `@popcraft/runtime` is part of
+- [Exporting to React Native](https://popcraft.app/docs/exporting/react-native): what `@popcraft/native` is part of
 - [Storefront components](https://popcraft.app/docs/exporting/commerce): a design as a Next.js Commerce store's pages
 
 MIT licensed. Copy anything here into your own projects.
